@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"dvarim\",\"date\":\"2026-12-12\",\"files\":{\"android\":{\"sha256\":\"8dba26ffd2bd6df769c034e76cec9fb940642a16f10ba3d1cb0aa1e43694fb43\",\"size\":48158798,\"url\":\"https://raw.githubusercontent.com/chesed153/dvarim-update/main/1.3.3/dvarim-1.3.3-android.apk\"},\"windows\":{\"sha256\":\"21b94c4a5dcd38a0a13c79db3455540a4ba719a9f7ac713a38b85add1d70d9bb\",\"size\":22702080,\"url\":\"https://raw.githubusercontent.com/chesed153/dvarim-update/main/1.3.3/dvarim-1.3.3-windows.exe\"}},\"notes\":\"· 새 버전이 나오면 프로그램이 알려 드리고, [지금 업데이트]를 누르면 스스로 받아 바꿉니다.\\n· 성경읽기표의 [읽기 일정]에 '1년 2독 도전!' 일정을 더했습니다.\",\"version\":\"1.3.3\"}",
+  "sig": "53b3f3b7c5e00f754a8e483d0b46008c4650a95499499dcf2030104172287ce13003d32a7c933da4fa0bdc04e68437b41e190689cdee2dacb8fdf1da2289c609"
+}
